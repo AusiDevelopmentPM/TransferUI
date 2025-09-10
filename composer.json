@@ -1,0 +1,6 @@
+{
+  "require": {
+    "pocketmine/pocketmine-mp": ">=5.33.1",
+    "j1b1x/forms": ">=v1.1.0"
+  }
+}
